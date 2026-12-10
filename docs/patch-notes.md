@@ -30,3 +30,4 @@
 - patch 29 — kite lorikeet — unit forge
 - patch 30 — kite lorikeet — unit forge
 - patch 31 — kite lorikeet — unit forge
+- patch 32 — kite lorikeet — unit forge
