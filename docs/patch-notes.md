@@ -141,3 +141,4 @@
 - patch 49 — kite lorikeet — unit forge
 - patch 50 — kite lorikeet — unit forge
 - patch 51 — kite lorikeet — unit forge
+- patch 52 — kite lorikeet — unit forge
