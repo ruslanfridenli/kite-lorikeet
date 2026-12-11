@@ -145,3 +145,4 @@
 - patch 53 — kite lorikeet — unit forge
 - patch 54 — kite lorikeet — unit forge
 - patch 55 — kite lorikeet — unit forge
+- patch 56 — kite lorikeet — unit forge
