@@ -116,3 +116,4 @@
 - patch 24 — kite lorikeet — unit forge
 - patch 25 — kite lorikeet — unit forge
 - patch 26 — kite lorikeet — unit forge
+- patch 27 — kite lorikeet — unit forge
